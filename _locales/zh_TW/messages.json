@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Bing 搜尋－隱藏 AI 摘要"
+  },
+  "extShortName": {
+    "message": "Bing 隱藏 AI 摘要"
+  },
+  "extDescription": {
+    "message": "隱藏 Bing 搜尋結果中的 Copilot AI 摘要，保留搜尋結果與 Copilot 分頁。"
+  }
+}

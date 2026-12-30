@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Bing Search: Hide AI Answers"
+  },
+  "extShortName": {
+    "message": "Hide Bing AI Answers"
+  },
+  "extDescription": {
+    "message": "Hides the Copilot AI answer in Bing Search results. Results and the Copilot tab stay."
+  }
+}

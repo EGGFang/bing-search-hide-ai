@@ -1,0 +1,6 @@
+/* Bing places the complete Copilot answer above or in the result list. */
+li.b_ans:has(#copans_container, .copans_container),
+#copans_container,
+.copans_container {
+  display: none !important;
+}
